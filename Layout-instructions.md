@@ -1,10 +1,10 @@
 Currently there are 5 layout instructions:
 
-1. `layout`
-2. `blocks`
-3. `remove_blocks`
-4. `view_helpers`
-5. `include`
+1. [`layout`](#1-layout)
+2. [`blocks`](#2-blocks)
+3. [`remove_blocks`](#3-remove_blocks)
+4. [`view_helpers`](#4-view_helpers)
+5. [`include`](#5-include)
 
 ## 1. `layout`
 
@@ -90,6 +90,7 @@ return [
         'footer' => true // remove footer
     ]
 ];
+````
 
 ## 4. `view_helpers`
 
@@ -166,6 +167,7 @@ return [
         ]
     ]
 ];
+````
 
 ## 5. `include`
 
