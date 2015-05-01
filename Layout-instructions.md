@@ -25,6 +25,11 @@ add blocks to layout:
 <?php
 return [
     'blocks' => [
+        /**
+         * unique block id
+         * can be referenced within the layout model by 
+         * ConLayout\Layout\Layout::getBlock('my.unique.block.id');
+         */
         'my.unique.block.id' => [
             /**
              * Can extend from ConLayout\Block\AbstractBlock
