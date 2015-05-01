@@ -12,6 +12,7 @@ sets the layout template:
 
 ````php
 <?php 
+// handle file e.g. default.php
 return [
     'layout' => 'layout/2cols-left'
 ];
@@ -23,6 +24,7 @@ add blocks to layout:
 
 ````php
 <?php
+// handle file e.g. default.php
 return [
     'blocks' => [
         /**
@@ -81,10 +83,11 @@ return [
 
 ## 3. `remove_blocks`
 
-remove specific blocks from the layout structure:
+remove blocks from the layout structure:
 
 ````php
 <?php
+// handle file e.g. application-index.php
 return [
     'remove_blocks' => [
         'footer' => true // remove footer
