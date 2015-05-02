@@ -17,7 +17,7 @@ $layoutUpdateListener->setArea($area);
 
 ````
 
-No you could add the paths for the areas in some module configuration:
+Now you could add the paths for the areas in some module configuration:
 
 ````php
 <?php
