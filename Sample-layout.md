@@ -1,1 +1,0 @@
-Copy `vendor/hummer2k/conlayout/sample/con-layout-sample.local.php` to `config/autoload/`
